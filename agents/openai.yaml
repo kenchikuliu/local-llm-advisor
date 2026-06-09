@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local LLM Advisor"
+  short_description: "Pick and validate local LLM setups"
+  default_prompt: "Use $local-llm-advisor to inspect my hardware, choose runnable local LLMs, and validate the setup."
